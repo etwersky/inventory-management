@@ -228,6 +228,10 @@ server/
 └── data/             # JSON data files
 ```
 
+### Code Comments
+
+Always document non-obvious logic changes with comments.
+
 ### Common Pitfalls
 
 **Avoid:**
@@ -243,6 +247,7 @@ server/
 - ✅ Handle optional parameters gracefully
 - ✅ Keep endpoints focused and simple
 - ✅ Write tests for new endpoints
+- ✅ Always document non-obvious logic changes with comments
 
 ### Debugging
 
